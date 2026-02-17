@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* --- 1. NEW PRIMARY: DEEP TEAL (Replaces Sage Green) --- */
+  /* Used for: Headings, Icons, Buttons */
+  .bg-nature { background-color: #0D5C63; }
+  .text-nature { color: #0D5C63; }
+  .border-nature { border-color: #0D5C63; }
+  
+  /* Light variants for backgrounds */
+  .bg-nature\/10 { background-color: rgba(13, 92, 99, 0.08); }
+  .bg-nature\/5 { background-color: rgba(13, 92, 99, 0.04); }
+  
+  /* --- 2. NEW BACKGROUND: CRISP PORCELAIN (Replaces Muddy Beige) --- */
+  /* Used for: Main Page Backgrounds */
+  .bg-earth { background-color: #F9FAFB; } /* Very light cool grey */
+  .text-earth { color: #F9FAFB; }
+  .bg-earth\/30 { background-color: #F3F4F6; }
+  .bg-earth\/40 { background-color: #E5E7EB; }
+
+  /* --- 3. NEW ACCENT: AMBER GOLD (For Dreams/Joy) --- */
+  /* Use this for specific highlights if needed */
+  .bg-dream { background-color: #F4A261; }
+  .text-dream { color: #F4A261; }
+
+  /* --- 4. TEXT COLORS --- */
+  .bg-charcoal { background-color: #1F2937; }
+  .text-charcoal { color: #1F2937; } /* Sharp Dark Blue-Grey */
+  .text-white { color: #FFFFFF; }
+
+  /* --- 5. CATEGORY COLORS (Specific to your Projects) --- */
+  .bg-orange-500 { background-color: #F4A261; } /* Food/SMILE */
+  .text-orange-500 { color: #E76F51; }
+  
+  .bg-blue-500 { background-color: #2A9D8F; } /* Medical */
+  .text-blue-500 { color: #264653; }
+}
+
+/* --- THE "CLEAN" TEXTURE --- */
+/* A very subtle grain to avoid the flat "default white" look, but cleaner than before */
+.bg-texture {
+  background-color: #F9FAFB;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* GLOBAL DEFAULTS */
+html, body {
+  scroll-behavior: smooth;
+  background-color: #F9FAFB; /* Clean Start */
+  color: #1F2937;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
